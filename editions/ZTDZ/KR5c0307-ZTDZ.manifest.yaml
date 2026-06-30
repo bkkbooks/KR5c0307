@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR5c0307/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0307/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 龍虎還丹訣
+  date: '2015-08-29 00:55:49.780451'
+  source:
+    repository: kanripo
+    path: KR5c0307
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0307_000-ZTDZ.yaml, hash: 'sha256:33c9d06f2831b868e8853f047d59140755ce28bdfdb3417c06439e3cb365c72f'}
+  - {seq: 1, filename: KR5c0307_001-ZTDZ.yaml, hash: 'sha256:18060a534cffe75db217c62729bfd4d5642c2d824ada74c6fef150df4b477b91'}
+  - {seq: 2, filename: KR5c0307_002-ZTDZ.yaml, hash: 'sha256:232b66f5959e7476882e9b6cfd26f3923d3419500bc7f376f49bd243f0bf6f6c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0307_000-ZTDZ.markers.yaml, hash: 'sha256:bfb8a7bf2b9128a6cd3e925e23f095d84b1feb15773f08e852e617d890cc2f09'}
+  - {seq: 1, role: markers, filename: assets/KR5c0307_001-ZTDZ.markers.yaml, hash: 'sha256:3b663d0409fda4ff6aa31890a014b990644f0562cf19119f98de9cb716d2709a'}
+  - {seq: 2, role: markers, filename: assets/KR5c0307_002-ZTDZ.markers.yaml, hash: 'sha256:5f7249b6ea1e6fe8ba8d1dbbd4ab067a4f6ea909bc4c267f5683ef10a53a83c9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5c0307_SJB_001-190107c
+    span:
+    - body
+    - 0
+    - 6451
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5c0307_SJB_002-190114b
+    span:
+    - body
+    - 0
+    - 11145
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:5c464d1fb6129720b94ed64f46ff51505c2257bcc5bfff78134117c83a0c3930

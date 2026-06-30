@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5c0307/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0307/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 龍虎還丹訣
+  date: '2015-08-29 00:55:49.780451'
+  source:
+    repository: kanripo
+    path: KR5c0307
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0307_000-HFL.yaml, hash: 'sha256:ac96d8b3108a313d5a653350ad2a997570da9e0499c2c36ebfc8d51e2ef0a038'}
+  - {seq: 1, filename: KR5c0307_001-HFL.yaml, hash: 'sha256:4e464b3f243b5b12edb7bd10be6eb46c1d95fa55832da46b2c7e3e3e78450cf1'}
+  - {seq: 2, filename: KR5c0307_002-HFL.yaml, hash: 'sha256:b95a482fd82076ce7ba01b2cc3d62c92a175647ad3e80658af2a244ca93ecc8b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5c0307_001-HFL.markers.yaml, hash: 'sha256:ec2240552757a5ac0074ec450c2587c6444fcf0dd87eb146d7fb7a66d8c46400'}
+  - {seq: 2, role: markers, filename: assets/KR5c0307_002-HFL.markers.yaml, hash: 'sha256:fb16a9116a4b4049e9cb2221b19de3fc4d98e1f0da959d94143601980af0bf33'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5c0307_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 6451
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5c0307_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 11145
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:ddffef5aeeb0559c58d29fde08e73db9ee81c9dfac278808b0ee0b9587a91be5
