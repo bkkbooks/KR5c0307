@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5c0307/v1
 canonical_location: https://kanripo.org/bkk/KR5c0307/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 龍虎還丹訣
   identifiers:
@@ -32,11 +32,11 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR5c0307_000.yaml, hash: 'sha256:6555f595e0bc3efe761d958c4b393f1d4c8e09893bdda065399634024c29af7e'}
-  - {seq: 1, filename: KR5c0307_001.yaml, hash: 'sha256:1e2341c74e0b930e6249a61567f2254932790c1323b90b4502d5a715fff7bc4a'}
-  - {seq: 2, filename: KR5c0307_002.yaml, hash: 'sha256:2c2a3843c04a2a3531353cc33672c5b9039f1d67afb92f78163b2d3bc6d9fbcb'}
+  - {seq: 1, filename: KR5c0307_001.yaml, hash: 'sha256:ab0c3293c3d8f28207b85b974c696c7aa9b2e972b1ec4513c731352ef9a6c8db'}
+  - {seq: 2, filename: KR5c0307_002.yaml, hash: 'sha256:5a1f35ee075be3cd0b259d0fff72546e1dbb6f81775eba485c46109bdb997343'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5c0307_001.markers.yaml, hash: 'sha256:b6c9303652748e0a1cd05c9c4b773a2da597a9a00e077807969d1355dbdcadb9'}
-  - {seq: 2, role: markers, filename: assets/KR5c0307_002.markers.yaml, hash: 'sha256:ad5d3f550a258ff76e581ec0422a7168985305cdaf3dc17f72476f4508d415af'}
+  - {seq: 1, role: markers, filename: assets/KR5c0307_001.markers.yaml, hash: 'sha256:2143236098633e74a88006394a091fa97cf46739cef79d3bef3bf93bc38fc5e2'}
+  - {seq: 2, role: markers, filename: assets/KR5c0307_002.markers.yaml, hash: 'sha256:eebfaee233320b1309325120761bc5ea948eab7994133e3e88579ed9b59a6b1f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -58,4 +58,7 @@ table_of_contents:
   label: juan 002
   type: section
   level: 1
-hash: sha256:148981801bc6e8b000eca78ab9bc38cf4b25915023e5581d61b6e37bfaa53ed8
+hash: sha256:5b8f6c88dd994d3ef001540e151a258b11e3aa3c48ce3919fee8856f0b99363f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
